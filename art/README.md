@@ -4,6 +4,7 @@
 - `agent-journal.gif`, `log-service.gif`, `pi-system-monitor.gif`: one looping explanation for each repository, 1200 px wide. Each opens on the complete picture, holds it for 6.4 seconds and then builds it again.
 - `<name>.png`: the complete picture of each GIF, for readers who turn animations off.
 - `logos/`: the logo of each repository, for dark and light pages. The original is in the `art/` folder of that repository.
+- `social-preview.png`: the image that social networks show for this repository, with its VectorCraft original.
 - `source/generate.mjs`: the generator. `kit.mjs` holds the shared shapes and type, and each other `.mjs` file is one scene.
 - `source/<name>.vectorcraft`: the editable VectorCraft document of each final picture, with live type.
 
