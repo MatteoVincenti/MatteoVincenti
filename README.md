@@ -18,7 +18,10 @@ These days, I also design **software agents, MCP servers, and AI integrations** 
 
 <p>
   <a href="https://github.com/MatteoVincenti/agent-journal">
-    <img src="./art/logos/agent-journal.svg" height="84" alt="Agent Journal" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./art/logos/agent-journal.svg">
+      <img src="./art/logos/agent-journal-light.svg" height="56" alt="Agent Journal" />
+    </picture>
   </a>
 </p>
 
@@ -51,7 +54,10 @@ At On Page®, I've worked on making the PIM accessible to AI assistants through 
 
 <p>
   <a href="https://github.com/MatteoVincenti/log-service-js">
-    <img src="./art/logos/log-service-js.svg" height="84" alt="LogService" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./art/logos/log-service-js.svg">
+      <img src="./art/logos/log-service-js-light.svg" height="56" alt="LogService" />
+    </picture>
   </a>
 </p>
 
@@ -66,7 +72,10 @@ A TypeScript logging library with pluggable strategies and providers. A strategy
 
 <p>
   <a href="https://github.com/MatteoVincenti/pi-system-monitor">
-    <img src="./art/logos/pi-system-monitor.svg" height="84" alt="Pi System Monitor" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./art/logos/pi-system-monitor.svg">
+      <img src="./art/logos/pi-system-monitor-light.svg" height="56" alt="Pi System Monitor" />
+    </picture>
   </a>
 </p>
 
@@ -81,7 +90,10 @@ A Docker-based monitoring setup for Raspberry Pi and Linux that brings metrics, 
 
 <p>
   <a href="https://github.com/MatteoVincenti/code-from-exercism">
-    <img src="./art/logos/code-from-exercism.svg" height="84" alt="Code from Exercism" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./art/logos/code-from-exercism.svg">
+      <img src="./art/logos/code-from-exercism-light.svg" height="56" alt="Code from Exercism" />
+    </picture>
   </a>
 </p>
 
