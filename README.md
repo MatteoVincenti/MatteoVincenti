@@ -88,17 +88,6 @@ A Docker-based monitoring setup for Raspberry Pi and Linux that brings metrics, 
   </picture>
 </p>
 
-<p>
-  <a href="https://github.com/MatteoVincenti/code-from-exercism">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./art/logos/code-from-exercism.svg">
-      <img src="./art/logos/code-from-exercism-light.svg" height="56" alt="Code from Exercism" />
-    </picture>
-  </a>
-</p>
-
-Thirty small exercises in Elixir, JavaScript and Rust, each with its tests.
-
 ## Where I put my energy
 
 - **Engineering leadership.** Share the reasoning, make the constraints clear, and give people room to own decisions. The best idea doesn't have to be mine.
