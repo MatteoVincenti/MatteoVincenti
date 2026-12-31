@@ -1,6 +1,20 @@
-# Artwork of the profile README
+# Artwork in the profile README
 
-- `header.png`: the opening image, a still of the website's hero (lockup, signal, axis, name and role), 1660 x 682.
+The profile uses three stills from the website redesign. Their editable VectorCraft sources live in the website design kit.
+
+| File | Source in the design kit |
+| --- | --- |
+| [path.png](path.png) | `pages/profile/path.vectorcraft` |
+| [catalogue.png](catalogue.png) | `shared/mcp/access.vectorcraft` |
+| [journal.png](journal.png) | `pages/home/projects-journal-en.vectorcraft` |
+
+The [Lucide and Feather licence notices](lucide-license.txt) cover the icon paths in the illustrations.
+
+## Earlier profile artwork
+
+The following sources and exports belong to the previous design. The generator below rebuilds those files only.
+
+- `header.png`: the former opening image, a still of the old website’s hero (lockup, signal, axis, name and role), 1660 x 682.
 - `agent-journal.gif`, `log-service.gif`, `pi-system-monitor.gif`: one looping explanation for each repository, 1200 px wide. Each opens on the complete picture, holds it for 6.4 seconds and then builds it again.
 - `<name>.png`: the complete picture of each GIF, for readers who turn animations off.
 - `logos/`: the logo of each repository, for dark and light pages. The original is in the `art/` folder of that repository.
