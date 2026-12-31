@@ -1,14 +1,29 @@
 # Artwork in the profile README
 
-The profile uses three stills from the website redesign. Their editable VectorCraft sources live in the website design kit.
+The [profile](../README.md) uses static SVGs from the website redesign. Each drawing has a separate dark version. The header uses a different composition on screens up to 720 pixels wide.
+
+| Illustration | Light | Dark |
+| --- | --- | --- |
+| Desktop header | [Header](header.svg) | [Header](header-dark.svg) |
+| Mobile header | [Header](header-mobile.svg) | [Header](header-mobile-dark.svg) |
+| Agent Journal | [Shared notes](journal.svg) | [Shared notes](journal-dark.svg) |
+| LogService | [Log routes](log-service.svg) | [Log routes](log-service-dark.svg) |
+| Pi System Monitor | [Device metrics](pi-monitor.svg) | [Device metrics](pi-monitor-dark.svg) |
+| Product catalogue | [MCP access](catalogue.svg) | [MCP access](catalogue-dark.svg) |
+
+The headers embed [Manrope](OFL.txt). The [Lucide and Feather licence notices](lucide-license.txt) cover the icon paths in the drawings.
+
+To check a change, open the README in each theme at 390 and 1280 pixels. Look at the project drawings at their actual size and make sure the active route or note still stands out.
+
+## Earlier website illustrations
+
+The previous profile used three stills from the website design kit.
 
 | File | Source in the design kit |
 | --- | --- |
 | [path.png](path.png) | `pages/profile/path.vectorcraft` |
 | [catalogue.png](catalogue.png) | `shared/mcp/access.vectorcraft` |
 | [journal.png](journal.png) | `pages/home/projects-journal-en.vectorcraft` |
-
-The [Lucide and Feather licence notices](lucide-license.txt) cover the icon paths in the illustrations.
 
 ## Earlier profile artwork
 
